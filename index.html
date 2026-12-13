@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#061426" />
+  <title>ABU RAIYAN | Fashion & Lifestyle</title>
+  <meta name="description" content="ABU RAIYAN Fashion & Lifestyle — Premium fashion for everyone in Bangladesh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="topbar">
+    <span>🚚 Free Shipping All Over Bangladesh</span><i></i><span>♢ Premium Quality Fashion</span><i></i><span>☎ Contact: আপনার নম্বর যোগ করুন</span>
+  </div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">A<span>R</span></span><span class="brand-name">ABU <b>RAIYAN</b><small>FASHION &amp; LIFESTYLE</small></span></a>
+    <form class="search" id="searchForm"><input id="searchInput" placeholder="Search for products..." aria-label="Search products"><button aria-label="Search">⌕</button></form>
+    <nav class="head-links"><a href="#account" id="accountLink">♙ <small>Account</small></a><a href="#wishlist">♡ <small>Wishlist</small></a><a href="#cart">🛒 <small>Cart <b id="cartCount">0</b></small></a></nav>
+  </header>
+  <nav class="nav">
+    <a class="active" href="#">⌂ Home</a><a href="#collections">Men</a><a href="#collections">Women</a><a href="#collections">Kids</a><a href="#products">New Arrivals</a><a href="#products">Sale</a><a href="#about">About Us</a><a href="#contact">Contact Us</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DRESS BETTER... LIVE STYLISH...</p>
+        <h1>ABU <span>RAIYAN</span></h1>
+        <h2>FASHION &amp; LIFESTYLE</h2>
+        <div class="hero-perks"><span>◇ Premium Quality</span><span>♢ Secure Shopping</span><span>🚚 Fast Delivery</span></div>
+        <a class="gold-btn" href="#products">Shop Now <b>→</b></a>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Fashion collection"></div>
+      <div class="hero-slogan">Be Trendy<br>Be You</div>
+    </section>
+
+    <section class="benefits">
+      <div>🚚 <b>Free Shipping</b><small>All Over Bangladesh</small></div><div>🛡️ <b>Cash on Delivery</b><small>Pay when you receive</small></div><div>🎧 <b>Customer Support</b><small>We are here to help</small></div><div>📦 <b>Easy Return</b><small>Return policy applies</small></div><div>◇ <b>Premium Quality</b><small>Fashion you can trust</small></div>
+    </section>
+
+    <section class="section" id="collections">
+      <div class="section-heading"><span></span><h2>Our Collections</h2><span></span></div>
+      <div class="collection-grid">
+        <a class="collection men" href="#products" data-category="Men"><b>Men Collection <em>→</em></b></a>
+        <a class="collection women" href="#products" data-category="Women"><b>Women Collection <em>→</em></b></a>
+        <a class="collection kids" href="#products" data-category="Kids"><b>Kids Collection <em>→</em></b></a>
+        <a class="collection accessories" href="#products" data-category="Accessories"><b>Accessories <em>→</em></b></a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-title-row"><h2 id="productHeading">Best Sellers</h2><a href="#products" id="viewAll">View All Products →</a></div>
+      <div class="filters">
+        <button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Men">Men</button><button class="filter" data-filter="Women">Women</button><button class="filter" data-filter="Kids">Kids</button><button class="filter" data-filter="Accessories">Accessories</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <div class="loading">পণ্য লোড হচ্ছে...</div>
+      </div>
+    </section>
+
+    <section class="about" id="about"><div><p class="eyebrow">OUR PROMISE</p><h2>Style that speaks for you.</h2><p>ABU RAIYAN Fashion &amp; Lifestyle-এ স্বাগতম। প্রতিদিনের ব্যবহার থেকে বিশেষ আয়োজন—আপনার পছন্দের ফ্যাশন এক জায়গায়।</p><a class="gold-btn" href="#products">Explore Collection →</a></div><div class="about-badge">AR<br><small>EST. 2026</small></div></section>
+  </main>
+
+  <footer id="contact"><div class="footer-brand">ABU <b>RAIYAN</b><small>FASHION &amp; LIFESTYLE</small></div><div><b>Customer Care</b><a href="#contact">Contact Us</a><a href="#about">About Us</a><a href="#returns">Return Policy</a></div><div><b>Information</b><span>Cash on Delivery</span><span>Delivery Across Bangladesh</span></div><div><b>Contact</b><span>আপনার ফোন নম্বর যোগ করুন</span><span>আপনার ঠিকানা যোগ করুন</span></div><p class="copyright">© 2026 ABU RAIYAN. All rights reserved.</p></footer>
+
+  <div class="modal-backdrop" id="cartModal"><div class="modal"><button class="close" data-close="cartModal">×</button><h2>Your Shopping Cart</h2><div id="cartItems"></div><div class="cart-total" id="cartTotal"></div><button class="gold-btn full" id="checkoutBtn">Checkout — Cash on Delivery</button></div></div>
+  <div class="modal-backdrop" id="checkoutModal"><div class="modal"><button class="close" data-close="checkoutModal">×</button><h2>অর্ডার সম্পন্ন করুন</h2><form id="checkoutForm" class="checkout-form"><label>আপনার নাম<input name="name" required></label><label>মোবাইল নম্বর<input name="phone" type="tel" required></label><label>সম্পূর্ণ ঠিকানা<textarea name="address" required></textarea></label><label>অতিরিক্ত নির্দেশনা<textarea name="note"></textarea></label><p class="cod-note">পেমেন্ট: Cash on Delivery (পণ্য হাতে পেয়ে মূল্য পরিশোধ)</p><button class="gold-btn full">অর্ডার কনফার্ম করুন</button></form></div></div>
+  <div class="modal-backdrop" id="adminModal"><div class="modal admin-modal"><button class="close" data-close="adminModal">×</button><div id="adminContent"><h2>Admin Login</h2><form id="adminLogin" class="checkout-form"><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><button class="gold-btn full">Login</button></form><p class="hint">অ্যাডমিন অ্যাক্সেসের জন্য Supabase সেটআপ ও Auth user তৈরি করতে হবে।</p></div></div></div>
+  <button class="admin-fab" id="adminOpen" title="Admin">⚙</button>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
